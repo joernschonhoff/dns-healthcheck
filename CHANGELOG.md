@@ -1,3 +1,10 @@
+## [0.1.11](https://gitlab.com/joern_schonhoff/dns-healthcheck/compare/v0.1.10...v0.1.11) (2026-11-23)
+
+
+### Bug Fixes
+
+* **deps:** update module golang.org/x/net to v0.63.0 ([1a11b3f](https://gitlab.com/joern_schonhoff/dns-healthcheck/commit/1a11b3fd900492f34cbc2f29570c309295175d86))
+
 ## [0.1.10](https://gitlab.com/joern_schonhoff/dns-healthcheck/compare/v0.1.9...v0.1.10) (2026-11-16)
 
 ## [0.1.9](https://gitlab.com/joern_schonhoff/dns-healthcheck/compare/v0.1.8...v0.1.9) (2026-11-09)
