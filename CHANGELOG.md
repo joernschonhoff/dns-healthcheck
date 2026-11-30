@@ -1,3 +1,5 @@
+## [0.1.12](https://gitlab.com/joern_schonhoff/dns-healthcheck/compare/v0.1.11...v0.1.12) (2026-11-30)
+
 ## [0.1.11](https://gitlab.com/joern_schonhoff/dns-healthcheck/compare/v0.1.10...v0.1.11) (2026-11-23)
 
 
